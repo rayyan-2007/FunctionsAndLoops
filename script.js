@@ -110,12 +110,12 @@ console.log("Total sum:", results);
 
 const table = (o) =>{
     for(let i=1; i<=o; i++){
-        console.log(i ,"*",i,"=",i*i);
+        console.log(o,"*",i,"=",o*i);
 
     }
 
 }
-const final = table(10);
+let final = table(10);
 console.log(final);
 
 //6) Digit Counter — Number Length Finder
@@ -157,7 +157,7 @@ function reverseNumber(num) {
     while(num>0){
         let reminingDigit = num % 10; //4,3,2,1
         reversed = reversed * 10 + reminingDigit; //-> 0*10+4 = 4;, 4*10+3 = 43; 43*10+2=432; 432*10+1=4321;
-        num = Math.floor(num / 10);   //                         
+        num = Math.floor(num / 10);                        
     }                                                                   
     return reversed;                                                      
 }                                                                         
@@ -199,18 +199,17 @@ console.log(Factans);
 //false → not prime
 
 const Prime = (n) =>{  
-     if(n<=1){
+     if(n<2){
         return false;
      }
      for(let i=2; i<=Math.sqrt(n); i++){  
         if(n % i === 0){
-            return false
+            return false;
         }
     }
      return true;
 }   
-let Validator = Prime(15)
-console.log(Validator)
+console.log(Prime(13));
 //Use a loop to test divisibility.
 //Sample test data
 //isPrime(7) → true
